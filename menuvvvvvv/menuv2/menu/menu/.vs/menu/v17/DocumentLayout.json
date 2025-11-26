@@ -1,0 +1,244 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|c:\\users\\mehdi\\desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\monumsent\\mosqueehassanii.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|solutionrelative:monumsent\\mosqueehassanii.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|c:\\users\\mehdi\\desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\monumsent\\mosqueehassanii.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|solutionrelative:monumsent\\mosqueehassanii.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|c:\\users\\mehdi\\desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\pages\\signinviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|solutionrelative:pages\\signinviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|c:\\users\\mehdi\\desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\pages\\signupviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|solutionrelative:pages\\signupviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|c:\\users\\mehdi\\desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\pages\\signinview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|solutionrelative:pages\\signinview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|c:\\users\\mehdi\\desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\pages\\signinview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|solutionrelative:pages\\signinview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|c:\\users\\mehdi\\desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\pages\\signupview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|solutionrelative:pages\\signupview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|c:\\users\\mehdi\\desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\resources\\splash\\splash.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|solutionrelative:resources\\splash\\splash.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|c:\\users\\mehdi\\desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\resources\\appicon\\appiconfg.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|solutionrelative:resources\\appicon\\appiconfg.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|c:\\users\\mehdi\\desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\menu.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|solutionrelative:menu.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|c:\\users\\mehdi\\desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\resources\\appicon\\appicon.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|solutionrelative:resources\\appicon\\appicon.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|c:\\users\\mehdi\\desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|solutionrelative:mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mehdi\\.nuget\\packages\\microsoft.maui.resizetizer\\8.0.100\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|c:\\users\\mehdi\\desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\hotel\\terminus.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{7DBD1B4C-420D-D7A5-BD27-3B5451EB2E53}|menu.csproj|solutionrelative:hotel\\terminus.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "mosqueeHassanII.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\monumsent\\mosqueeHassanII.xaml.cs",
+              "RelativeDocumentMoniker": "monumsent\\mosqueeHassanII.xaml.cs",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\monumsent\\mosqueeHassanII.xaml.cs",
+              "RelativeToolTip": "monumsent\\mosqueeHassanII.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T19:00:20.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "mosqueeHassanII.xaml",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\monumsent\\mosqueeHassanII.xaml",
+              "RelativeDocumentMoniker": "monumsent\\mosqueeHassanII.xaml",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\monumsent\\mosqueeHassanII.xaml",
+              "RelativeToolTip": "monumsent\\mosqueeHassanII.xaml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFcAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-01T18:59:35.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SignInView.xaml",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\Pages\\SignInView.xaml",
+              "RelativeDocumentMoniker": "Pages\\SignInView.xaml",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\Pages\\SignInView.xaml",
+              "RelativeToolTip": "Pages\\SignInView.xaml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAC0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-01T17:45:06.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SignUpViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\Pages\\SignUpViewModel.cs",
+              "RelativeDocumentMoniker": "Pages\\SignUpViewModel.cs",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\Pages\\SignUpViewModel.cs",
+              "RelativeToolTip": "Pages\\SignUpViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T17:42:21.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SignInViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\Pages\\SignInViewModel.cs",
+              "RelativeDocumentMoniker": "Pages\\SignInViewModel.cs",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\Pages\\SignInViewModel.cs",
+              "RelativeToolTip": "Pages\\SignInViewModel.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowDMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T17:35:51.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SignUpView.xaml",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\Pages\\SignUpView.xaml",
+              "RelativeDocumentMoniker": "Pages\\SignUpView.xaml",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\Pages\\SignUpView.xaml",
+              "RelativeToolTip": "Pages\\SignUpView.xaml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAC0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-01T17:45:32.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SignInView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\Pages\\SignInView.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\SignInView.xaml.cs",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\Pages\\SignInView.xaml.cs",
+              "RelativeToolTip": "Pages\\SignInView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T18:31:44.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "splash.svg",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\Resources\\Splash\\splash.svg",
+              "RelativeDocumentMoniker": "Resources\\Splash\\splash.svg",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\Resources\\Splash\\splash.svg",
+              "RelativeToolTip": "Resources\\Splash\\splash.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKTSURBVDhPjVNLSFRRGP7unTsz9w75uOaMZlMNpo1aFFJRodRGN7UwatMiKgga3JgVRBSNSA8RooUFLRycCCpc9ITIFi0EW\u002BhCW/gONYUcxplsQL13nKv3dM6ZGV\u002BE9N37c\u002B455/\u002B\u002B/7s/5whYA7/fP5L63BSCIDxvbGxsAiEktZQEE6Brm6K1tXWS5TU0NNQyjsiZKQgCBgBChQ2Q\u002BfswpytgDLmg9zihD9XBNJfhcrlstPoeqlVPRS6uCBDy1broLnN29PkxPeaFFmpC79gOdEu9sB8KQRt\u002Bz/NUVbUGAoGpJIfc5j2gZIuv3fam/sCNGrdjGLGwE23hR\u002BiMeBCKAbXlOTgfr0VW9QfqD4iEZ5BIJNAWDI5yB75X0tXqwrc1JZk90MKVUEq/4UplFc4W5UKwiHjaO4tx90NWiYfT5cQuj4dRITLrZfn9104XtOD3\u002BE4z7/BrqIoKZ4YM37E8XNifA4vdiuCIApPzWY9Wmy9h6UfOpd13t89FstEceyF2PJlAfNHkm6y6xSbxcTASpyuMyFT4NoeI6PV6mzEvvIy0oO\u002BXPVGULaMs186jVLVil0zzF\u002BI4ki\u002BnqjP\u002BGgemrp0Z\u002BHn8T0d0nyrOTky\u002B8x0tNoxE0iZrcSqXz5lAcroCcXkeBcGpyzcnowRTDk9xoDuEmbkE5vRlfB6cRcWzIXibv\u002BNTf5ST0y7SEBa6MGIaOFje2VUnZSgPTFECMZM9YCeLde6cdwvuVLlXrVMFWXGAHqRRaUlDezyEic6tlbFBbW/oS8nHbf0RDZIooDDLipPeTJwozIJJH4EIoG/y1/6Fe/5bj6lFousa0WjoWjoWiLYhGNidWHcXDNhOsVGWFSg0ZCUdDigbIo11Zv73Oq8C\u002BAsr5V2IWWNA0gAAAABJRU5ErkJggg==",
+              "WhenOpened": "2025-05-01T17:29:26.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appiconfg.svg",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\Resources\\AppIcon\\appiconfg.svg",
+              "RelativeDocumentMoniker": "Resources\\AppIcon\\appiconfg.svg",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\Resources\\AppIcon\\appiconfg.svg",
+              "RelativeToolTip": "Resources\\AppIcon\\appiconfg.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKTSURBVDhPjVNLSFRRGP7unTsz9w75uOaMZlMNpo1aFFJRodRGN7UwatMiKgga3JgVRBSNSA8RooUFLRycCCpc9ITIFi0EW\u002BhCW/gONYUcxplsQL13nKv3dM6ZGV\u002BE9N37c\u002B455/\u002B\u002B/7s/5whYA7/fP5L63BSCIDxvbGxsAiEktZQEE6Brm6K1tXWS5TU0NNQyjsiZKQgCBgBChQ2Q\u002BfswpytgDLmg9zihD9XBNJfhcrlstPoeqlVPRS6uCBDy1broLnN29PkxPeaFFmpC79gOdEu9sB8KQRt\u002Bz/NUVbUGAoGpJIfc5j2gZIuv3fam/sCNGrdjGLGwE23hR\u002BiMeBCKAbXlOTgfr0VW9QfqD4iEZ5BIJNAWDI5yB75X0tXqwrc1JZk90MKVUEq/4UplFc4W5UKwiHjaO4tx90NWiYfT5cQuj4dRITLrZfn9104XtOD3\u002BE4z7/BrqIoKZ4YM37E8XNifA4vdiuCIApPzWY9Wmy9h6UfOpd13t89FstEceyF2PJlAfNHkm6y6xSbxcTASpyuMyFT4NoeI6PV6mzEvvIy0oO\u002BXPVGULaMs186jVLVil0zzF\u002BI4ki\u002BnqjP\u002BGgemrp0Z\u002BHn8T0d0nyrOTky\u002B8x0tNoxE0iZrcSqXz5lAcroCcXkeBcGpyzcnowRTDk9xoDuEmbkE5vRlfB6cRcWzIXibv\u002BNTf5ST0y7SEBa6MGIaOFje2VUnZSgPTFECMZM9YCeLde6cdwvuVLlXrVMFWXGAHqRRaUlDezyEic6tlbFBbW/oS8nHbf0RDZIooDDLipPeTJwozIJJH4EIoG/y1/6Fe/5bj6lFousa0WjoWjoWiLYhGNidWHcXDNhOsVGWFSg0ZCUdDigbIo11Zv73Oq8C\u002BAsr5V2IWWNA0gAAAABJRU5ErkJggg==",
+              "WhenOpened": "2025-05-01T16:47:15.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appicon.svg",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\Resources\\AppIcon\\appicon.svg",
+              "RelativeDocumentMoniker": "Resources\\AppIcon\\appicon.svg",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\Resources\\AppIcon\\appicon.svg",
+              "RelativeToolTip": "Resources\\AppIcon\\appicon.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAABhAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKTSURBVDhPjVNLSFRRGP7unTsz9w75uOaMZlMNpo1aFFJRodRGN7UwatMiKgga3JgVRBSNSA8RooUFLRycCCpc9ITIFi0EW\u002BhCW/gONYUcxplsQL13nKv3dM6ZGV\u002BE9N37c\u002B455/\u002B\u002B/7s/5whYA7/fP5L63BSCIDxvbGxsAiEktZQEE6Brm6K1tXWS5TU0NNQyjsiZKQgCBgBChQ2Q\u002BfswpytgDLmg9zihD9XBNJfhcrlstPoeqlVPRS6uCBDy1broLnN29PkxPeaFFmpC79gOdEu9sB8KQRt\u002Bz/NUVbUGAoGpJIfc5j2gZIuv3fam/sCNGrdjGLGwE23hR\u002BiMeBCKAbXlOTgfr0VW9QfqD4iEZ5BIJNAWDI5yB75X0tXqwrc1JZk90MKVUEq/4UplFc4W5UKwiHjaO4tx90NWiYfT5cQuj4dRITLrZfn9104XtOD3\u002BE4z7/BrqIoKZ4YM37E8XNifA4vdiuCIApPzWY9Wmy9h6UfOpd13t89FstEceyF2PJlAfNHkm6y6xSbxcTASpyuMyFT4NoeI6PV6mzEvvIy0oO\u002BXPVGULaMs186jVLVil0zzF\u002BI4ki\u002BnqjP\u002BGgemrp0Z\u002BHn8T0d0nyrOTky\u002B8x0tNoxE0iZrcSqXz5lAcroCcXkeBcGpyzcnowRTDk9xoDuEmbkE5vRlfB6cRcWzIXibv\u002BNTf5ST0y7SEBa6MGIaOFje2VUnZSgPTFECMZM9YCeLde6cdwvuVLlXrVMFWXGAHqRRaUlDezyEic6tlbFBbW/oS8nHbf0RDZIooDDLipPeTJwozIJJH4EIoG/y1/6Fe/5bj6lFousa0WjoWjoWiLYhGNidWHcXDNhOsVGWFSg0ZCUdDigbIo11Zv73Oq8C\u002BAsr5V2IWWNA0gAAAABJRU5ErkJggg==",
+              "WhenOpened": "2025-05-01T16:47:12.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Microsoft.Maui.Resizetizer.After.targets",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\.nuget\\packages\\microsoft.maui.resizetizer\\8.0.100\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\.nuget\\packages\\microsoft.maui.resizetizer\\8.0.100\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets",
+              "ToolTip": "C:\\Users\\Mehdi\\.nuget\\packages\\microsoft.maui.resizetizer\\8.0.100\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\.nuget\\packages\\microsoft.maui.resizetizer\\8.0.100\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets",
+              "ViewState": "AgIAAFQCAAAAAAAAAAAewHYCAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-05-01T16:43:45.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "menu.csproj",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\menu.csproj",
+              "RelativeDocumentMoniker": "menu.csproj",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\menu.csproj",
+              "RelativeToolTip": "menu.csproj",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-01T16:39:26.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\MauiProgram.cs",
+              "RelativeToolTip": "MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T16:57:53.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Terminus.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\hotel\\Terminus.xaml.cs",
+              "RelativeDocumentMoniker": "hotel\\Terminus.xaml.cs",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\tourisme\\menuvvvvvv\\menuv2\\menu\\menu\\hotel\\Terminus.xaml.cs",
+              "RelativeToolTip": "hotel\\Terminus.xaml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAiwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T13:03:26.24Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
